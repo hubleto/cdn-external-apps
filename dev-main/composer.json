@@ -12,11 +12,56 @@
 		{
 			"type": "vcs",
 			"url":	"https://github.com/181551301/wai-blue/hubleto-vehicle-log"
+		},
+		{
+			"type": "vcs",
+			"url":	"https://github.com/181551301/wai-blue/hubleto-ohs-core"
+		},
+		{
+			"type": "vcs",
+			"url":	"https://github.com/181551301/wai-blue/hubleto-ohs-hazards"
+		},
+		{
+			"type": "vcs",
+			"url":	"https://github.com/181551301/wai-blue/hubleto-ohs-clinics"
+		},
+		{
+			"type": "vcs",
+			"url":	"https://github.com/181551301/wai-blue/hubleto-ohs-clients"
+		},
+		{
+			"type": "vcs",
+			"url":	"https://github.com/181551301/wai-blue/hubleto-ohs-branches"
+		},
+		{
+			"type": "vcs",
+			"url":	"https://github.com/181551301/wai-blue/hubleto-ohs-employees"
+		},
+		{
+			"type": "vcs",
+			"url":	"https://github.com/181551301/wai-blue/hubleto-ohs-medical-exams"
+		},
+		{
+			"type": "vcs",
+			"url":	"https://github.com/181551301/wai-blue/hubleto-ohs-audits"
+		},
+		{
+			"type": "vcs",
+			"url":	"https://github.com/181551301/wai-blue/hubleto-ohs-documents"
 		}
 	],
 	"require": {
 		"rindo789/hubleto-worksheet-boards": "dev-main",
 		"wai-blue/hubleto-einvoice": "dev-main",
-		"wai-blue/hubleto-vehicle-log": "dev-main"
+		"wai-blue/hubleto-vehicle-log": "dev-main",
+		"wai-blue/hubleto-ohs-core": "dev-main",
+		"wai-blue/hubleto-ohs-hazards": "dev-main",
+		"wai-blue/hubleto-ohs-clinics": "dev-main",
+		"wai-blue/hubleto-ohs-clients": "dev-main",
+		"wai-blue/hubleto-ohs-branches": "dev-main",
+		"wai-blue/hubleto-ohs-employees": "dev-main",
+		"wai-blue/hubleto-ohs-medical-exams": "dev-main",
+		"wai-blue/hubleto-ohs-audits": "dev-main",
+		"wai-blue/hubleto-ohs-documents": "dev-main"
 	}
 }
