@@ -48,6 +48,10 @@
 		{
 			"type": "vcs",
 			"url":	"https://github.com/181551301/wai-blue/hubleto-ohs-documents"
+		},
+		{
+			"type": "vcs",
+			"url":	"https://github.com/181551301/wai-blue/hubleto-server-report"
 		}
 	],
 	"require": {
@@ -62,6 +66,7 @@
 		"wai-blue/hubleto-ohs-employees": "dev-main",
 		"wai-blue/hubleto-ohs-medical-exams": "dev-main",
 		"wai-blue/hubleto-ohs-audits": "dev-main",
-		"wai-blue/hubleto-ohs-documents": "dev-main"
+		"wai-blue/hubleto-ohs-documents": "dev-main",
+		"wai-blue/hubleto-server-report": "dev-main"
 	}
 }
